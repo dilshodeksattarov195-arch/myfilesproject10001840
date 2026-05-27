@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productcrocess",
+        "uuid": 8329680,
+        "checksum": "duoqk"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
